@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#b3262d"/>
+  <rect x="54" y="54" width="404" height="404" rx="54" fill="#e6bd73" stroke="#f4efe6" stroke-width="16"/>
+  <path d="M108 176h296M108 336h296M176 108v296M256 108v296M336 108v296M222 176l68 64m0-64-68 64m-68 32 68 64m0-64-68 64" fill="none" stroke="#5a3a18" stroke-linecap="round" stroke-width="12"/>
+  <circle cx="256" cy="256" r="68" fill="#fbefd5" stroke="#c0262d" stroke-width="12"/>
+  <text x="256" y="280" fill="#c0262d" font-family="serif" font-size="66" font-weight="700" text-anchor="middle">帥</text>
+</svg>
